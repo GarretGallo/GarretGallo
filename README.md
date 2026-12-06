@@ -69,20 +69,6 @@ raw and unstructured data into optimized pipelines, warehouses, and analytics-re
 
   <!-- ROW 2 -->
   <tr>
-    <td valign="top" style="width:50%; padding:14px 12px; border:1px solid #30363d;">
-      <div align="center" style="margin-bottom:6px;"><strong>📈 VGC Analytics Pipeline</strong></div>
-      <p style="margin:10px 0 10px 0;">
-      </p>
-        Analyzed 38K+ teams & 225K+ Pokémon from over 75 major tournaments using Python, MySQL, and Power BI.
-      </p>
-      <!-- Technologies Used -->
-      <p align="center">
-            <em>Techstack</em>
-            <br>
-            <img src="ToolkitVGC.png" width="150" />
-            <br>
-            🔗 <a href="https://github.com/GarretGallo/Pokemon_Stats">View Repo</a>
-            </p>
     </td>
     <td valign="top" style="width:50%; padding:14px 12px; border:1px solid #30363d;">
       <div align="center" style="margin-bottom:6px;"><strong>🧪 IoT Gas Monitor Data Pipeline</strong></div>
